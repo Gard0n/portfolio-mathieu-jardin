@@ -376,7 +376,19 @@ export function Gantt({
 }) {
   const pct = (m: number) => `${(m / total) * 100}%`;
   return (
-    <div className="overflow-x-auto pb-2">
+    <>
+    <ul className="space-y-3 md:hidden">
+      {rows.map((r) => (
+        <li key={r.name} className="flex gap-3 border-b border-border pb-3">
+          <span aria-hidden className={cn("mt-1.5 h-3 w-3 shrink-0 rounded-full", r.tone === "structure" ? "bg-structure" : "bg-accent")} />
+          <div>
+            <p className="font-semibold text-structure">{r.name}</p>
+            <p className="font-mono text-xs text-muted">{r.note}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+    <div className="hidden overflow-x-auto pb-2 md:block">
       <div role="img" aria-label="Frise des chantiers" className="min-w-[900px]">
         <div className="grid grid-cols-[200px_1fr_220px] gap-4">
           <span />
@@ -415,5 +427,6 @@ export function Gantt({
         ) : null}
       </div>
     </div>
+    </>
   );
 }

@@ -63,7 +63,7 @@ export function Header() {
       </div>
       <nav
         aria-label="Navigation mobile"
-        className="flex items-center gap-3 overflow-x-auto border-t border-border px-6 py-3 text-xs md:hidden"
+        className="flex items-center gap-3 overflow-x-auto border-t border-border px-6 py-3 text-xs [scrollbar-width:none] md:hidden [&::-webkit-scrollbar]:hidden"
       >
         {siteContent.nav.map((item) => (
           <Link
