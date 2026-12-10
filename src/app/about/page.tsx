@@ -54,10 +54,8 @@ const skills = [
 ];
 
 const lab = [
-  { img: "/site/nexus.jpg", name: "Nexus", body: "Journal culturel : films, séries, livres, jeux, musique.", stack: "React · TypeScript", href: "/projects/nexus-journal-culturel" },
-  { img: "/site/bullet.jpg", name: "Bullet Journal", body: "Daily log, habitudes, projets et reviews, 100 % local.", stack: "PWA", href: "/projects/bullet-journal" },
-  { img: "/site/minus.jpg", name: "Minus", body: "Scorer et classer des parties de fléchettes entre amis.", stack: "PWA", href: "/projects/minus-flechettes" },
-  { img: null, name: "Stepz", body: "Compter ses pas et se classer avec ses amis, chaque semaine.", stack: "React Native · Play Store", href: "/projects/stepz-app" }
+  { img: "/site/nexus.jpg", name: "Nexus", body: "Un seul endroit pour tout ce que je regarde, lis, joue et écoute.", stack: "React · TypeScript" },
+  { img: "/site/bullet.jpg", name: "Bullet Journal", body: "Un bullet journal numérique, sans compte et sans tracking.", stack: "PWA · 100 % local" }
 ];
 
 export default function AboutPage() {
@@ -176,22 +174,16 @@ export default function AboutPage() {
       <section aria-labelledby="labo" className="space-y-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <SectionTitle eyebrow="le labo" title="Ce que je construis pour moi." id="labo" />
-          <p className="max-w-sm text-[15px]">Des projets perso pour apprendre, tester des idées, et parce que c&apos;est fun.</p>
+          <Link href="/labo" className="border-b-2 border-accent pb-1 font-semibold text-structure">Voir le labo →</Link>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-5 md:grid-cols-2">
           {lab.map((p) => (
             <Link
               key={p.name}
-              href={p.href}
+              href="/labo"
               className="group flex flex-col overflow-hidden rounded-[28px_28px_28px_8px] border border-border bg-surface/80 shadow-glow transition motion-safe:hover:-translate-y-1"
             >
-              {p.img ? (
-                <Image src={p.img} alt={`Capture de ${p.name}`} width={1200} height={653} className="aspect-video h-auto w-full object-cover object-top" />
-              ) : (
-                <div className="flex aspect-video items-center justify-center bg-structure">
-                  <span className="text-5xl font-bold text-bg">{p.name}</span>
-                </div>
-              )}
+              <Image src={p.img} alt={`Capture de ${p.name}`} width={1200} height={653} className="aspect-video h-auto w-full object-cover object-top" />
               <div className="flex flex-col gap-1.5 p-5">
                 <h3 className="text-xl font-semibold">{p.name}</h3>
                 <p className="text-sm">{p.body}</p>

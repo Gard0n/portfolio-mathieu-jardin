@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/etudes-de-cas/grdn-bonus",
     "/etudes-de-cas/grdn-match",
     "/etudes-de-cas/grdn-bridge",
-    "/projects",
+    "/labo",
     "/services",
     "/services/app-sur-mesure",
     "/contact"
