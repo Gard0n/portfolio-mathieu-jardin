@@ -1,5 +1,8 @@
 import type { Config } from "tailwindcss";
 
+const withAlpha = (variable: string) =>
+  `color-mix(in srgb, var(${variable}) calc(<alpha-value> * 100%), transparent)`;
+
 const config: Config = {
   content: [
     "./src/app/**/*.{ts,tsx}",
@@ -8,19 +11,20 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      // color-mix permet les variantes d'opacité (bg-accent/15, text-bg/80...) sur des couleurs en variables CSS
       colors: {
-        bg: "var(--bg)",
-        surface: "var(--surface)",
-        text: "var(--text)",
-        muted: "var(--muted)",
-        accent: "var(--accent)",
-        "accent-hover": "var(--accent-hover)",
-        accent2: "var(--accent-2)",
-        structure: "var(--structure)",
+        bg: withAlpha("--bg"),
+        surface: withAlpha("--surface"),
+        text: withAlpha("--text"),
+        muted: withAlpha("--muted"),
+        accent: withAlpha("--accent"),
+        "accent-hover": withAlpha("--accent-hover"),
+        accent2: withAlpha("--accent-2"),
+        structure: withAlpha("--structure"),
         ring: "var(--ring)",
         border: "var(--border)",
-        success: "var(--success)",
-        danger: "var(--danger)"
+        success: withAlpha("--success"),
+        danger: withAlpha("--danger")
       },
       fontFamily: {
         sans: ["var(--font-sans)", "ui-sans-serif", "system-ui"],
