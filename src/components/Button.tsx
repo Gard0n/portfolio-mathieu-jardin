@@ -27,9 +27,9 @@ type ButtonProps = ButtonLinkProps | ButtonButtonProps;
 
 const variants = {
   primary:
-    "bg-accent text-bg hover:bg-accent-hover shadow-soft focus-visible:ring-2 focus-visible:ring-ring",
+    "bg-structure text-bg hover:opacity-90 shadow-soft focus-visible:ring-2 focus-visible:ring-ring",
   secondary:
-    "bg-surface text-text border border-border hover:border-accent/50 focus-visible:ring-2 focus-visible:ring-ring",
+    "bg-transparent text-structure border-[1.5px] border-structure hover:bg-structure/5 focus-visible:ring-2 focus-visible:ring-ring",
   ghost:
     "bg-transparent text-text hover:bg-surface border border-transparent focus-visible:ring-2 focus-visible:ring-ring"
 };

@@ -100,7 +100,7 @@ export function ContactForm() {
           autoComplete="name"
           value={values.name}
           onChange={(e) => setValues((p) => ({ ...p, name: e.target.value }))}
-          className="mt-2 w-full rounded-2xl border border-border bg-surface/80 px-4 py-3 text-sm text-text placeholder:text-muted [color-scheme:dark] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="mt-2 w-full rounded-[16px_16px_16px_4px] border-[1.5px] border-border bg-bg px-4 py-3 text-sm text-text placeholder:text-muted [color-scheme:light] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           placeholder="Ton prénom ou nom d'entreprise"
           required
         />
@@ -116,7 +116,7 @@ export function ContactForm() {
           autoComplete="email"
           value={values.email}
           onChange={(e) => setValues((p) => ({ ...p, email: e.target.value }))}
-          className="mt-2 w-full rounded-2xl border border-border bg-surface/80 px-4 py-3 text-sm text-text placeholder:text-muted [color-scheme:dark] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="mt-2 w-full rounded-[16px_16px_16px_4px] border-[1.5px] border-border bg-bg px-4 py-3 text-sm text-text placeholder:text-muted [color-scheme:light] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           placeholder="ton@email.com"
           required
         />
@@ -131,7 +131,7 @@ export function ContactForm() {
           rows={5}
           value={values.message}
           onChange={(e) => setValues((p) => ({ ...p, message: e.target.value }))}
-          className="mt-2 w-full resize-none rounded-2xl border border-border bg-surface/80 px-4 py-3 text-sm text-text placeholder:text-muted [color-scheme:dark] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="mt-2 w-full resize-none rounded-[16px_16px_16px_4px] border-[1.5px] border-border bg-bg px-4 py-3 text-sm text-text placeholder:text-muted [color-scheme:light] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           placeholder="Décris ton projet ou ta question..."
           required
         />
