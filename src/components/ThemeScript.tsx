@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-before-interactive-script-outside-document */
 import Script from "next/script";
 
-const code = `document.documentElement.classList.add('dark');`;
+const code = `document.documentElement.classList.remove('dark');`;
 
 export function ThemeScript() {
   return (
