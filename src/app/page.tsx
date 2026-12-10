@@ -70,7 +70,7 @@ export default function HomePage() {
     <div className="space-y-24">
       <section className="reveal grid gap-12 md:grid-cols-[1.6fr_0.8fr] md:items-end">
         <div className="min-w-0">
-          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-accent">/ freelance GRDN · Lille &amp; remote</p>
+          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-ink">/ freelance GRDN · Lille &amp; remote</p>
           <h1 className="text-5xl font-bold leading-[0.92] tracking-[-0.045em] sm:text-6xl md:text-8xl">
             Je fais grandir
             <br />
@@ -78,7 +78,7 @@ export default function HomePage() {
             <br />
             Shopify.
             <br />
-            <span className="text-accent">
+            <span className="text-accent-hover">
               Et je construis
               <br />
               ce qui manque.
@@ -170,7 +170,7 @@ export default function HomePage() {
               </span>
               <h3 className={cn("mt-auto text-2xl font-semibold leading-tight", o.dark && "text-bg")}>{o.title}</h3>
               <p className={cn("text-sm", o.dark && "text-bg/80")}>{o.body}</p>
-              <p className={cn("font-mono text-[11px]", o.dark ? "text-bg/75" : "text-accent")}>{o.tag} →</p>
+              <p className={cn("font-mono text-[11px]", o.dark ? "text-bg/75" : "text-ink")}>{o.tag} →</p>
             </Link>
           ))}
         </div>
@@ -194,7 +194,7 @@ export default function HomePage() {
                 <Pill>alternance · AVS</Pill>
               </div>
               <h3 className="mb-2 mt-5 text-2xl font-semibold leading-tight">Un an sur Shopify : faire grandir une boutique, une brique à la fois</h3>
-              <p className="font-mono text-xs text-accent">+49 % de commandes · ×2,7 abonnés actifs →</p>
+              <p className="font-mono text-xs text-ink">+49 % de commandes · ×2,7 abonnés actifs →</p>
             </div>
             <div className="pb-3 pr-3">
               <Image

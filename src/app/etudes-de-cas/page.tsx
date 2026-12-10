@@ -66,7 +66,7 @@ export default function CaseStudiesPage() {
     <div className="space-y-24">
       <section className="reveal grid gap-10 md:grid-cols-[1.5fr_0.8fr] md:items-end">
         <div className="min-w-0">
-          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-accent">
+          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-ink">
             / études de cas · 2 en alternance, 3 apps maison
           </p>
           <h1 className="text-5xl font-bold leading-[0.92] tracking-[-0.045em] md:text-8xl">
@@ -74,7 +74,7 @@ export default function CaseStudiesPage() {
             <br />
             construit.
             <br />
-            <span className="text-accent">
+            <span className="text-accent-hover">
               Et ce que
               <br />
               ça a donné.
@@ -186,7 +186,7 @@ export default function CaseStudiesPage() {
       <section aria-labelledby="apps" className="space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.08em] text-accent">/ les apps maison</p>
+            <p className="font-mono text-xs uppercase tracking-[0.08em] text-ink">/ les apps maison</p>
             <h2 id="apps" className="mt-3 text-3xl font-semibold tracking-[-0.03em] md:text-4xl">
               3 apps Shopify, nées d&apos;un vrai besoin.
             </h2>

@@ -5,7 +5,9 @@ import { Button } from "@/components/Button";
 import { siteContent } from "@/content/siteContent";
 import { pushDataLayerEvent } from "@/lib/analytics";
 
-const FORMSPREE_ENDPOINT = `https://formspree.io/f/${process.env.NEXT_PUBLIC_FORMSPREE_ID}`;
+// L'ID Formspree est public (il finit dans le JS du navigateur) : valeur par défaut si la variable n'est pas fournie au build
+const FORMSPREE_ID = process.env.NEXT_PUBLIC_FORMSPREE_ID || "xojpqzyj";
+const FORMSPREE_ENDPOINT = `https://formspree.io/f/${FORMSPREE_ID}`;
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 

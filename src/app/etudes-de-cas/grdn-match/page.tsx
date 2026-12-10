@@ -25,7 +25,7 @@ const score = (
     </p>
     <div className="flex flex-wrap gap-1.5 font-mono text-[11px]">
       {["catégorie × poids", "tags × poids", "métafields × poids"].map((c) => (
-        <span key={c} className="rounded-full border border-accent/60 px-2.5 py-0.5 text-accent">
+        <span key={c} className="rounded-full border border-accent/60 px-2.5 py-0.5 text-ink">
           {c}
         </span>
       ))}

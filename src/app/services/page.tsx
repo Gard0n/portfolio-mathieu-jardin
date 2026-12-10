@@ -91,11 +91,11 @@ export default function ServicesPage() {
     <div className="space-y-24">
       <section className="reveal grid gap-10 md:grid-cols-[1.6fr_0.8fr] md:items-end">
         <div className="min-w-0">
-          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-accent">/ services · tarifs indicatifs</p>
+          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-ink">/ services · tarifs indicatifs</p>
           <h1 className="text-5xl font-bold leading-[0.92] tracking-[-0.045em] md:text-8xl">
             Des offres claires.
             <br />
-            <span className="text-accent">Des prix affichés.</span>
+            <span className="text-accent-hover">Des prix affichés.</span>
           </h1>
           <Squiggle className="mt-5 h-3 w-56 text-accent" />
         </div>
@@ -106,7 +106,7 @@ export default function ServicesPage() {
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             {["TPE & PME", "petites boutiques", "indépendants"].map((c) => (
-              <span key={c} className="rounded-full border border-accent/60 px-3 py-1 font-mono text-[11px] text-accent">
+              <span key={c} className="rounded-full border border-accent/60 px-3 py-1 font-mono text-[11px] text-ink">
                 {c}
               </span>
             ))}
@@ -129,7 +129,7 @@ export default function ServicesPage() {
           </ul>
         </div>
         <div className="flex flex-col gap-2.5 rounded-[28px_28px_28px_8px] bg-bg p-8">
-          <p className="font-mono text-xs text-accent">à partir de</p>
+          <p className="font-mono text-xs text-ink">à partir de</p>
           <p className="text-6xl font-bold leading-none tracking-[-0.04em] text-structure">1 400 €</p>
           <p className="font-mono text-xs leading-relaxed">
             ~4 semaines · 350 €/semaine
@@ -166,7 +166,7 @@ export default function ServicesPage() {
               <Bullets items={o.items} />
               <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-dashed border-border pt-4">
                 {o.proof ? (
-                  <Link href={o.proof.href} className="font-mono text-xs text-accent hover:text-structure">
+                  <Link href={o.proof.href} className="font-mono text-xs text-ink hover:text-structure">
                     ↳ {o.proof.label}
                   </Link>
                 ) : (
@@ -187,7 +187,7 @@ export default function ServicesPage() {
             href="/services/app-sur-mesure"
             className="flex flex-col gap-4 rounded-[32px_32px_32px_8px] border border-accent/40 bg-accent/20 p-7 transition hover:bg-accent/30 md:p-8"
           >
-            <p className="font-mono text-xs uppercase tracking-[0.06em] text-accent">06 · nouveau</p>
+            <p className="font-mono text-xs uppercase tracking-[0.06em] text-ink">06 · nouveau</p>
             <h3 className="mt-auto text-3xl font-semibold leading-tight tracking-[-0.03em]">App Shopify sur mesure</h3>
             <p className="text-text">Quand aucune app du store ne colle : un outil construit pour ta boutique, frais maîtrisés et contrôle complet.</p>
             <p className="text-xl font-bold text-structure">Sur devis →</p>

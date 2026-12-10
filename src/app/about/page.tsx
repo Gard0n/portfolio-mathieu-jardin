@@ -63,11 +63,11 @@ export default function AboutPage() {
     <div className="space-y-24">
       <section className="reveal grid items-center gap-12 md:grid-cols-[1.5fr_0.9fr]">
         <div className="min-w-0">
-          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-accent">/ à propos · Gard0n en ligne</p>
+          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-ink">/ à propos · Gard0n en ligne</p>
           <h1 className="text-6xl font-bold leading-[0.92] tracking-[-0.045em] md:text-8xl">
             Mathieu
             <br />
-            Jardin<span className="text-accent">.</span>
+            Jardin<span className="text-accent-hover">.</span>
           </h1>
           <Squiggle className="mt-5 h-3 w-56 text-accent" />
           <p className="mt-6 max-w-2xl text-xl leading-relaxed text-text">
@@ -127,7 +127,7 @@ export default function AboutPage() {
               <div className="pb-10">
                 <p className="mb-1 font-mono text-xs text-muted md:hidden">{t.date}</p>
                 <h3 className="text-xl font-semibold">{t.title}</h3>
-                <p className="mb-3 mt-1 font-mono text-xs text-accent">{t.place}</p>
+                <p className="mb-3 mt-1 font-mono text-xs text-ink">{t.place}</p>
                 <Bullets items={t.items} />
                 {t.href ? (
                   <Link href={t.href} className="mt-3 inline-block font-mono text-xs text-structure underline decoration-accent underline-offset-4">
@@ -187,7 +187,7 @@ export default function AboutPage() {
               <div className="flex flex-col gap-1.5 p-5">
                 <h3 className="text-xl font-semibold">{p.name}</h3>
                 <p className="text-sm">{p.body}</p>
-                <p className="font-mono text-[11px] text-accent">{p.stack}</p>
+                <p className="font-mono text-[11px] text-ink">{p.stack}</p>
               </div>
             </Link>
           ))}
@@ -195,7 +195,7 @@ export default function AboutPage() {
       </section>
 
       <section aria-label="En dehors du boulot" className="flex flex-wrap items-center gap-6 rounded-[40px_40px_40px_10px] bg-accent/15 p-8 md:p-10">
-        <p className="font-mono text-xs uppercase tracking-[0.06em] text-accent">/ en dehors du boulot</p>
+        <p className="font-mono text-xs uppercase tracking-[0.06em] text-ink">/ en dehors du boulot</p>
         {["Manga", "Jeux vidéo", "Rap français"].map((i) => (
           <span key={i} className="flex items-center gap-6 text-2xl font-semibold text-structure md:text-3xl">
             {i}

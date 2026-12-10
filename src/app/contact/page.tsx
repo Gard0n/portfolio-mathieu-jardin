@@ -23,9 +23,9 @@ export default function ContactPage() {
   return (
     <div className="space-y-20">
       <section className="reveal">
-        <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-accent">/ contact</p>
+        <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-ink">/ contact</p>
         <h1 className="text-6xl font-bold leading-[0.9] tracking-[-0.045em] md:text-9xl">
-          On en parle<span className="text-accent"> ?</span>
+          On en parle<span className="text-accent-hover"> ?</span>
         </h1>
         <Squiggle className="mt-5 h-3 w-56 text-accent" />
         <p className="mt-6 max-w-2xl text-xl leading-relaxed">

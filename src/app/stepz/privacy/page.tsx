@@ -11,8 +11,8 @@ export default function StepzPrivacyPage() {
     <div className="space-y-12">
       {/* Hero */}
       <section className="rounded-[32px_32px_32px_8px] border border-border bg-surface/80 p-8 shadow-glow">
-        <Link href="/projects/stepz-app" className="text-xs text-muted hover:text-text">
-          ← Retour à Stepz
+        <Link href="/" className="text-xs text-muted hover:text-text">
+          ← Retour à l&apos;accueil
         </Link>
         <div className="mt-4 flex items-center gap-3">
           <span className="text-4xl">👟</span>
@@ -87,7 +87,7 @@ export default function StepzPrivacyPage() {
           <h2 className="text-lg font-semibold">5. Suppression de vos données</h2>
           <p className="text-sm text-muted">
             Vous pouvez supprimer votre compte et l&apos;intégralité de vos données à tout moment depuis l&apos;écran de profil de l&apos;application ou en contactant{" "}
-            <a href="mailto:mathieu.jardin.pro@gmail.com" className="text-accent hover:underline">
+            <a href="mailto:mathieu.jardin.pro@gmail.com" className="text-ink hover:underline">
               mathieu.jardin.pro@gmail.com
             </a>.
           </p>
@@ -104,7 +104,7 @@ export default function StepzPrivacyPage() {
           <h2 className="text-lg font-semibold">7. Contact</h2>
           <p className="text-sm text-muted">
             Pour toute question relative à vos données personnelles :{" "}
-            <a href="mailto:mathieu.jardin.pro@gmail.com" className="text-accent hover:underline">
+            <a href="mailto:mathieu.jardin.pro@gmail.com" className="text-ink hover:underline">
               mathieu.jardin.pro@gmail.com
             </a>
           </p>

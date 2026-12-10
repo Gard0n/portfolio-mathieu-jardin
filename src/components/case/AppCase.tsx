@@ -74,7 +74,7 @@ export function AppCase({
                   key={b}
                   className={cn(
                     "rounded-full border px-3 py-1 font-mono text-[11px] uppercase tracking-[0.06em]",
-                    dark ? "border-bg/40 text-bg/80" : "border-accent/60 text-accent"
+                    dark ? "border-bg/40 text-bg/80" : "border-accent/60 text-ink"
                   )}
                 >
                   {b}
@@ -82,7 +82,7 @@ export function AppCase({
               ))}
             </div>
           </div>
-          <p className={cn("mt-8 font-mono text-sm font-bold", dark ? "text-bg/80" : "text-accent")}>{name}</p>
+          <p className={cn("mt-8 font-mono text-sm font-bold", dark ? "text-bg/80" : "text-ink")}>{name}</p>
           <h1 className={cn("mt-2 text-4xl font-semibold leading-[1] tracking-[-0.04em] md:text-6xl", dark && "text-bg")}>{hook}</h1>
           <Squiggle className="mt-4 h-3 w-48 text-accent" />
           <p className={cn("mt-6 max-w-2xl text-lg", dark ? "text-bg/85" : "text-text")}>{lede}</p>

@@ -28,9 +28,9 @@ export function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-bg/70 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-border bg-bg/85 backdrop-blur">
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
-        <Link href="/" className="text-sm font-semibold tracking-wide text-structure">
+        <Link href="/" className="text-lg font-bold tracking-[-0.02em] text-structure">
           {siteContent.site.name}
         </Link>
         <nav aria-label="Navigation principale" className="hidden items-center gap-6 md:flex">
@@ -41,7 +41,7 @@ export function Header() {
               aria-current={isActive(item.href) ? "page" : undefined}
               className={cn(
                 "relative pb-1 text-sm transition",
-                isActive(item.href) ? "text-structure font-medium" : "text-muted hover:text-text"
+                isActive(item.href) ? "text-structure font-semibold" : "text-text/80 hover:text-structure"
               )}
             >
               {item.label}
@@ -55,7 +55,7 @@ export function Header() {
           <Link
             href="/contact"
             onClick={() => pushDataLayerEvent("cta_click", { cta: "travailler_ensemble", location: "header" })}
-            className="hidden rounded-full border border-accent/50 bg-accent/10 px-4 py-2 text-xs font-medium text-accent transition hover:bg-accent/20 md:inline-flex"
+            className="hidden rounded-full bg-structure px-5 py-2.5 text-sm font-semibold text-bg transition hover:opacity-90 md:inline-flex"
           >
             Travailler ensemble
           </Link>
@@ -73,7 +73,7 @@ export function Header() {
             className={cn(
               "whitespace-nowrap rounded-full border px-3 py-1",
               isActive(item.href)
-                ? "border-accent bg-accent text-bg"
+                ? "border-structure bg-structure text-bg"
                 : "border-border bg-surface/70 text-muted"
             )}
           >

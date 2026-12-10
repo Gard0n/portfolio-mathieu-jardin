@@ -19,6 +19,7 @@ const config: Config = {
         muted: withAlpha("--muted"),
         accent: withAlpha("--accent"),
         "accent-hover": withAlpha("--accent-hover"),
+        ink: withAlpha("--accent-ink"),
         accent2: withAlpha("--accent-2"),
         structure: withAlpha("--structure"),
         ring: "var(--ring)",

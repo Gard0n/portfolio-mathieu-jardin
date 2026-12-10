@@ -69,7 +69,7 @@ export default function StepzSafetyPage() {
           <h2 className="text-lg font-semibold">4. Signalement</h2>
           <p className="text-sm text-muted">
             Les utilisateurs peuvent signaler tout problème lié à la sécurité directement depuis l&apos;application (écran Profil) ou en contactant :{" "}
-            <a href="mailto:mathieu.jardin.pro@gmail.com" className="text-accent hover:underline">
+            <a href="mailto:mathieu.jardin.pro@gmail.com" className="text-ink hover:underline">
               mathieu.jardin.pro@gmail.com
             </a>
           </p>
@@ -89,7 +89,7 @@ export default function StepzSafetyPage() {
           <h2 className="text-lg font-semibold">6. Contact</h2>
           <p className="text-sm text-muted">
             Pour toute question relative à la sécurité des enfants ou pour signaler un abus :{" "}
-            <a href="mailto:mathieu.jardin.pro@gmail.com" className="text-accent hover:underline">
+            <a href="mailto:mathieu.jardin.pro@gmail.com" className="text-ink hover:underline">
               mathieu.jardin.pro@gmail.com
             </a>
           </p>

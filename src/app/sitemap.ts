@@ -19,11 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services/app-sur-mesure",
     "/contact"
   ];
-  const projectRoutes = siteContent.projects.items.map(
-    (project) => `/projects/${project.slug}`
-  );
-
-  return [...staticRoutes, ...projectRoutes].map((route) => ({
+  return staticRoutes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
     changeFrequency: "monthly",

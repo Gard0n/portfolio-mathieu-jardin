@@ -46,7 +46,7 @@ const how = (
     </div>
     <div className="overflow-x-auto rounded-[28px_28px_28px_8px] border border-border bg-surface/80 shadow-glow">
       <table className="w-full min-w-[560px] border-collapse font-mono text-[13px]">
-        <caption className="px-4 pb-1 pt-5 text-left text-xs uppercase tracking-[0.06em] text-accent">
+        <caption className="px-4 pb-1 pt-5 text-left text-xs uppercase tracking-[0.06em] text-ink">
           Historique des synchros · chaque ligne tracée
         </caption>
         <thead>

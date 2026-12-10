@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 export function Eyebrow({ children, className }: { children: React.ReactNode; className?: string }) {
   return (
-    <p className={cn("font-mono text-xs uppercase tracking-[0.08em] text-accent", className)}>
+    <p className={cn("font-mono text-xs uppercase tracking-[0.08em] text-ink", className)}>
       / {children}
     </p>
   );
@@ -44,7 +44,7 @@ export function Pill({ children, className }: { children: React.ReactNode; class
   return (
     <span
       className={cn(
-        "inline-flex items-center rounded-full border border-accent/60 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.06em] text-accent",
+        "inline-flex items-center rounded-full border border-accent/60 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink",
         className
       )}
     >
@@ -88,7 +88,7 @@ export function CaseHero({
             ))}
           </div>
         </div>
-        {kicker ? <p className="mt-8 font-mono text-sm font-bold text-accent">{kicker}</p> : null}
+        {kicker ? <p className="mt-8 font-mono text-sm font-bold text-ink">{kicker}</p> : null}
         <h1 className={cn("text-4xl font-semibold leading-[1] tracking-[-0.04em] md:text-6xl", kicker ? "mt-2" : "mt-8")}>
           {title}
         </h1>
@@ -217,7 +217,7 @@ export function Chantier({
     <article className="grid gap-8 rounded-[32px_32px_32px_8px] border border-border bg-surface/80 p-6 shadow-glow md:grid-cols-2 md:p-9">
       <div className="min-w-0 space-y-4">
         <div className="flex flex-wrap items-baseline gap-3">
-          <span className="font-mono text-sm text-accent">{num}</span>
+          <span className="font-mono text-sm text-ink">{num}</span>
           <Pill className="text-[10px]">{tag}</Pill>
           <span className="font-mono text-xs text-muted">{period}</span>
         </div>
@@ -300,7 +300,7 @@ export function CaseCta({
   return (
     <section className="grid gap-6 md:grid-cols-[2fr_1fr]">
       <div className="flex flex-col items-start gap-4 rounded-[40px_40px_40px_10px] border border-accent/40 bg-accent/15 p-8 md:p-12">
-        <p className="font-mono text-xs uppercase tracking-[0.06em] text-accent">{eyebrow}</p>
+        <p className="font-mono text-xs uppercase tracking-[0.06em] text-ink">{eyebrow}</p>
         <h2 className="text-3xl font-semibold leading-[1.05] tracking-[-0.035em] md:text-4xl">{title}</h2>
         <p className="text-text">{line}</p>
         <TrackedLink
@@ -333,7 +333,7 @@ export function Steps({ items }: { items: [string, string][] }) {
     <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(170px,1fr))]">
       {items.map(([t, d], i) => (
         <li key={t} className={cn("border-t-[3px] pt-5", i < (items.length + 1) / 2 ? "border-structure" : "border-accent")}>
-          <span className="font-mono text-sm text-accent">0{i + 1}</span>
+          <span className="font-mono text-sm text-ink">0{i + 1}</span>
           <h3 className="mb-2 mt-2 text-lg font-semibold">{t}</h3>
           <p className="text-sm">{d}</p>
         </li>

@@ -53,7 +53,7 @@ const projects = [
 ];
 
 function Label({ children }: { children: React.ReactNode }) {
-  return <p className="mt-3 font-mono text-xs uppercase tracking-[0.06em] text-accent">/ {children}</p>;
+  return <p className="mt-3 font-mono text-xs uppercase tracking-[0.06em] text-ink">/ {children}</p>;
 }
 
 export default function LabPage() {
@@ -61,11 +61,11 @@ export default function LabPage() {
     <div className="space-y-16">
       <section className="reveal grid gap-10 md:grid-cols-[1.6fr_0.8fr] md:items-end">
         <div className="min-w-0">
-          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-accent">/ le labo · projets perso</p>
+          <p className="mb-5 font-mono text-xs uppercase tracking-[0.08em] text-ink">/ le labo · projets perso</p>
           <h1 className="text-5xl font-bold leading-[0.92] tracking-[-0.045em] md:text-8xl">
             Des idées,
             <br />
-            <span className="text-accent">testées pour de vrai.</span>
+            <span className="text-accent-hover">testées pour de vrai.</span>
           </h1>
           <Squiggle className="mt-5 h-3 w-56 text-accent" />
         </div>
@@ -116,7 +116,7 @@ export default function LabPage() {
               <ol className="space-y-2.5 text-base text-text">
                 {p.how.map((h, k) => (
                   <li key={h} className="flex gap-3">
-                    <span className="shrink-0 pt-0.5 font-mono text-sm text-accent">0{k + 1}</span>
+                    <span className="shrink-0 pt-0.5 font-mono text-sm text-ink">0{k + 1}</span>
                     <span>{h}</span>
                   </li>
                 ))}

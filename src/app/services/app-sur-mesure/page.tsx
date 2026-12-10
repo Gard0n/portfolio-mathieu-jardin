@@ -67,13 +67,13 @@ export default function CustomAppPage() {
           <Link href="/services" className="font-mono text-xs text-muted hover:text-text">
             ← tous les services
           </Link>
-          <p className="mb-5 mt-6 font-mono text-xs uppercase tracking-[0.08em] text-accent">/ services · développement d&apos;app sur mesure</p>
+          <p className="mb-5 mt-6 font-mono text-xs uppercase tracking-[0.08em] text-ink">/ services · développement d&apos;app sur mesure</p>
           <h1 className="text-5xl font-bold leading-[0.92] tracking-[-0.045em] md:text-8xl">
             Une app faite
             <br />
             pour ta boutique.
             <br />
-            <span className="text-accent">
+            <span className="text-accent-hover">
               Pas pour 10 000
               <br />
               autres.
@@ -92,7 +92,7 @@ export default function CustomAppPage() {
               ["04 · Match", "/etudes-de-cas/grdn-match"],
               ["05 · Bridge", "/etudes-de-cas/grdn-bridge"]
             ].map(([l, h]) => (
-              <Link key={h} href={h} className="rounded-full border border-accent/60 px-3 py-1.5 font-mono text-xs text-accent hover:bg-accent/10">
+              <Link key={h} href={h} className="rounded-full border border-accent/60 px-3 py-1.5 font-mono text-xs text-ink hover:bg-accent/10">
                 {l}
               </Link>
             ))}
@@ -133,7 +133,7 @@ export default function CustomAppPage() {
             <tbody>
               {compare.map(([k, a, b]) => (
                 <tr key={k} className="border-t border-border">
-                  <th scope="row" className="p-5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.05em] text-accent">{k}</th>
+                  <th scope="row" className="p-5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.05em] text-ink">{k}</th>
                   <td className="p-5 text-sm text-muted">{a}</td>
                   <td className="bg-accent/15 p-5 text-sm font-semibold text-structure">{b}</td>
                 </tr>
@@ -149,7 +149,7 @@ export default function CustomAppPage() {
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {builds.map((b) => (
             <div key={b.title} className="flex flex-col gap-2.5 rounded-[28px_28px_28px_8px] border border-border bg-surface/80 p-6 shadow-glow">
-              <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-accent">{b.tag}</span>
+              <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink">{b.tag}</span>
               <h3 className="text-xl font-semibold leading-tight">{b.title}</h3>
               <p className="text-sm">{b.body}</p>
               {b.proof ? (

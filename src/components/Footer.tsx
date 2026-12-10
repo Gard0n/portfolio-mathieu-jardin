@@ -4,42 +4,52 @@ import { siteContent } from "@/content/siteContent";
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-bg/70">
-      <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-6 py-10 text-sm text-muted md:flex-row md:items-center md:justify-between">
-        <div>
-          <p className="text-text font-medium">{siteContent.site.name}</p>
-          <p>{siteContent.site.role}</p>
-          <p className="mt-1 text-xs">
-            Freelance disponible -{" "}
-            <a href={`mailto:${siteContent.site.email}`} className="hover:text-text">
-              {siteContent.site.email}
-            </a>
-          </p>
+    <footer className="mt-12 border-t border-border">
+      <div className="mx-auto grid w-full max-w-6xl gap-10 px-6 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div className="space-y-3">
+          <p className="text-lg font-bold tracking-[-0.02em] text-structure">{siteContent.site.name}</p>
+          <p className="text-sm">Développeur Shopify &amp; stratège e-commerce, Lille &amp; remote.</p>
+          <a
+            href={`mailto:${siteContent.site.email}`}
+            className="inline-block font-mono text-xs text-structure underline decoration-accent underline-offset-4"
+          >
+            {siteContent.site.email}
+          </a>
         </div>
-        <div className="flex flex-wrap gap-3">
-          {siteContent.nav.map((item) => (
-            <Link key={item.href} href={item.href} className="hover:text-text">
-              {item.label}
-            </Link>
-          ))}
-        </div>
-        <div className="flex gap-3">
-          {siteContent.contact.links
-            .filter((link) => link.label === "GitHub" || link.label === "LinkedIn")
-            .map((link) => (
-              <TrackedLink
-                key={link.label}
-                href={link.href}
-                className="rounded-full border border-border px-3 py-1 hover:border-accent/60"
-                target="_blank"
-                rel="noreferrer"
-                event="outbound_link_click"
-                eventParams={{ label: link.label, location: "footer" }}
-              >
-                {link.label}
-              </TrackedLink>
+        <nav aria-label="Pied de page" className="space-y-2">
+          <p className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink">/ le site</p>
+          <ul className="space-y-1.5 text-sm">
+            {siteContent.nav.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className="text-text/80 hover:text-structure">
+                  {item.label}
+                </Link>
+              </li>
             ))}
+          </ul>
+        </nav>
+        <div className="space-y-2">
+          <p className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink">/ ailleurs</p>
+          <ul className="space-y-1.5 text-sm">
+            {siteContent.contact.links.map((link) => (
+              <li key={link.label}>
+                <TrackedLink
+                  href={link.href}
+                  className="text-text/80 hover:text-structure"
+                  target="_blank"
+                  rel="noreferrer"
+                  event="outbound_link_click"
+                  eventParams={{ label: link.label, location: "footer" }}
+                >
+                  {link.label} ↗
+                </TrackedLink>
+              </li>
+            ))}
+          </ul>
         </div>
+      </div>
+      <div className="mx-auto w-full max-w-6xl border-t border-border px-6 py-5 font-mono text-[11px] text-muted">
+        © {new Date().getFullYear()} {siteContent.site.name} · Mathieu Jardin, micro-entrepreneur
       </div>
     </footer>
   );
