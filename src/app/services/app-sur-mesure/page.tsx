@@ -23,8 +23,8 @@ const builds: { tag: string; title: string; body: string; proof?: { label: strin
     title: "Automatiser le panier",
     body: "Cadeaux offerts sous conditions, recommandations, règles de prix propres à ta boutique.",
     proof: [
-      { label: "GRDN Bonus", href: "/etudes-de-cas/grdn-bonus" },
-      { label: "GRDN Match", href: "/etudes-de-cas/grdn-match" }
+      { label: "Bonus", href: "/etudes-de-cas/grdn-bonus" },
+      { label: "Match", href: "/etudes-de-cas/grdn-match" }
     ]
   },
   {
@@ -32,7 +32,7 @@ const builds: { tag: string; title: string; body: string; proof?: { label: strin
     title: "Faire parler tes apps entre elles",
     body: "Quand deux outils ne se synchronisent pas tout seuls : abonnements, fidélité, codes promo.",
     proof: [
-      { label: "GRDN Bridge", href: "/etudes-de-cas/grdn-bridge" },
+      { label: "Bridge", href: "/etudes-de-cas/grdn-bridge" },
       { label: "fidélité × abonnement", href: "/etudes-de-cas/un-an-sur-shopify-avs" }
     ]
   },

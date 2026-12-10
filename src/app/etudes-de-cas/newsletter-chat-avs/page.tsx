@@ -209,7 +209,7 @@ export default function NewsletterCaseStudy() {
         line="Rédaction, rythme et nettoyage de base : on regarde ensemble ce qui a du sens."
         button="En parler"
         href="/contact"
-        next={{ href: "/etudes-de-cas/grdn-bonus", label: "Étude suivante", num: "03", title: "GRDN Bonus : le cadeau automatique" }}
+        next={{ href: "/etudes-de-cas/grdn-bonus", label: "Étude suivante", num: "03", title: "Bonus : le cadeau automatique" }}
       />
     </div>
   );

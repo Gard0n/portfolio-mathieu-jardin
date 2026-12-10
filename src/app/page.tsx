@@ -47,9 +47,9 @@ const offers = [
 ];
 
 const apps = [
-  { n: "03", name: "GRDN Bonus", stat: "~200 cadeaux distribués", href: "/etudes-de-cas/grdn-bonus" },
-  { n: "04", name: "GRDN Match", stat: "+8 % de CA", href: "/etudes-de-cas/grdn-match" },
-  { n: "05", name: "GRDN Bridge", stat: "100 % des prix alignés", href: "/etudes-de-cas/grdn-bridge" }
+  { n: "03", name: "Bonus", stat: "~200 cadeaux distribués", href: "/etudes-de-cas/grdn-bonus" },
+  { n: "04", name: "Match", stat: "+8 % de CA", href: "/etudes-de-cas/grdn-match" },
+  { n: "05", name: "Bridge", stat: "100 % des prix alignés", href: "/etudes-de-cas/grdn-bridge" }
 ];
 
 const testimonials = [

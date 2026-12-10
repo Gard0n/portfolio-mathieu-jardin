@@ -69,7 +69,7 @@ export function AppCase({
               {num}
             </span>
             <div className="flex flex-col items-start gap-2">
-              {["Née en alternance chez AVS", "Version publique · bientôt"].map((b) => (
+              {["Née en alternance chez AVS"].map((b) => (
                 <span
                   key={b}
                   className={cn(

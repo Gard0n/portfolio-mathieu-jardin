@@ -2,7 +2,7 @@ import { AppCase } from "@/components/case/AppCase";
 import { Figure, Steps } from "@/components/case/CaseKit";
 
 export const metadata = {
-  title: "GRDN Bonus : le cadeau automatique",
+  title: "Bonus : le cadeau automatique",
   description:
     "Étude de cas : une app Shopify qui ajoute automatiquement un produit offert au panier selon des règles. Environ 200 cadeaux distribués chez Animaux Vie & Santé."
 };
@@ -31,14 +31,14 @@ export default function BonusCaseStudy() {
   return (
     <AppCase
       num="03"
-      name="GRDN Bonus"
+      name="Bonus"
       hook="Le bon cadeau, au bon moment, sans y penser."
       lede="Une app Shopify qui ajoute automatiquement un produit offert au panier, selon des règles que le marchand règle lui-même."
       tone="surface"
       heroVisual={rule}
       fiche={[
         ["Contexte", "Besoin réel sur la boutique Animaux Vie & Santé"],
-        ["Cadre", "Alternance · version publique éditée par GRDN"],
+        ["Cadre", "Alternance chez Animaux Vie & Santé"],
         ["Rôle", "Conception, dev et mise en production"]
       ]}
       stack={["Shopify", "App Shopify", "Backend Railway"]}
@@ -85,7 +85,7 @@ export default function BonusCaseStudy() {
         "Un marchand doit pouvoir changer une promo sans appeler un dev.",
         "Si on ne trace pas ce qu'on offre, on ne sait pas ce que ça rapporte."
       ]}
-      next={{ href: "/etudes-de-cas/grdn-match", label: "Étude suivante", num: "04", title: "GRDN Match : un cross-sell qui a du sens" }}
+      next={{ href: "/etudes-de-cas/grdn-match", label: "Étude suivante", num: "04", title: "Match : un cross-sell qui a du sens" }}
     />
   );
 }

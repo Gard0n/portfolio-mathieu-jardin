@@ -7,7 +7,6 @@ export const siteContent = {
     { label: "Accueil", href: "/" },
     { label: "À propos", href: "/about" },
     { label: "Études de cas", href: "/etudes-de-cas" },
-    { label: "Produits", href: "/apps" },
     { label: "Services", href: "/services" },
     { label: "Contact", href: "/contact" }
   ],

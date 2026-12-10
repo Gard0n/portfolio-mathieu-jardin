@@ -24,7 +24,7 @@ const apps = [
   {
     num: "03",
     href: "/etudes-de-cas/grdn-bonus",
-    name: "GRDN Bonus",
+    name: "Bonus",
     title: "Le cadeau qui s'ajoute tout seul au panier",
     body: "Règles par montant, produit ou historique d'achat, sans code.",
     tone: "surface" as const
@@ -32,7 +32,7 @@ const apps = [
   {
     num: "04",
     href: "/etudes-de-cas/grdn-match",
-    name: "GRDN Match",
+    name: "Match",
     title: "Un cross-sell qui comprend le catalogue",
     body: "Scoring sur les métafields, dans le panier et au checkout.",
     tone: "accent" as const
@@ -40,7 +40,7 @@ const apps = [
   {
     num: "05",
     href: "/etudes-de-cas/grdn-bridge",
-    name: "GRDN Bridge",
+    name: "Bridge",
     title: "Des prix d'abonnement toujours justes",
     body: "Remises Shopify répercutées sur les abonnements Recharge.",
     tone: "structure" as const
@@ -186,12 +186,12 @@ export default function CaseStudiesPage() {
       <section aria-labelledby="apps" className="space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.08em] text-accent">/ les apps GRDN</p>
+            <p className="font-mono text-xs uppercase tracking-[0.08em] text-accent">/ les apps maison</p>
             <h2 id="apps" className="mt-3 text-3xl font-semibold tracking-[-0.03em] md:text-4xl">
               3 apps Shopify, nées d&apos;un vrai besoin.
             </h2>
           </div>
-          <p className="max-w-xs font-mono text-xs">Développées en alternance chez AVS, versions publiques éditées par GRDN.</p>
+          <p className="max-w-xs font-mono text-xs">Conçues et développées en alternance chez Animaux Vie &amp; Santé.</p>
         </div>
         <div className="grid gap-6 md:grid-cols-3">
           {apps.map((a) => {

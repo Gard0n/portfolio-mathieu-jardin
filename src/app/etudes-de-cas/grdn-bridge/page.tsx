@@ -2,7 +2,7 @@ import { AppCase } from "@/components/case/AppCase";
 import { cn } from "@/lib/utils";
 
 export const metadata = {
-  title: "GRDN Bridge : des prix d'abonnement toujours justes",
+  title: "Bridge : des prix d'abonnement toujours justes",
   description:
     "Étude de cas : une app qui répercute les remises Shopify sur les prix d'abonnement Recharge, en lecture seule côté catalogue."
 };
@@ -24,10 +24,10 @@ function Node({ title, sub, variant }: { title: string; sub: string; variant: "p
 }
 
 const heroFlow = (
-  <div role="img" aria-label="Shopify vers GRDN Bridge vers Recharge" className="flex flex-col gap-3">
+  <div role="img" aria-label="Shopify vers Bridge vers Recharge" className="flex flex-col gap-3">
     <Node title="Shopify" sub="remises automatiques par palier de quantité" variant="plain" />
     <span aria-hidden className="self-center text-2xl text-accent">↓</span>
-    <Node title="GRDN Bridge" sub="lit · compare · envoie" variant="accent" />
+    <Node title="Bridge" sub="lit · compare · envoie" variant="accent" />
     <span aria-hidden className="self-center text-2xl text-accent">↓</span>
     <Node title="Recharge" sub="prix récurrent de chaque abonnement à jour" variant="plain" />
   </div>
@@ -78,14 +78,14 @@ export default function BridgeCaseStudy() {
   return (
     <AppCase
       num="05"
-      name="GRDN Bridge"
+      name="Bridge"
       hook="Les remises Shopify, enfin répercutées sur les abonnements."
       lede="Une app qui synchronise automatiquement les remises du catalogue Shopify vers les prix d'abonnement Recharge, sans jamais modifier le catalogue."
       tone="structure"
       heroVisual={heroFlow}
       fiche={[
         ["Contexte", "Besoin réel sur la boutique Animaux Vie & Santé"],
-        ["Cadre", "Alternance · version publique éditée par GRDN"],
+        ["Cadre", "Alternance chez Animaux Vie & Santé"],
         ["Rôle", "Conception, dev et mise en production"]
       ]}
       stack={["Shopify", "Recharge API", "Backend Railway", "FR / EN"]}

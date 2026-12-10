@@ -3,7 +3,7 @@ import { Figure, Steps } from "@/components/case/CaseKit";
 import { cn } from "@/lib/utils";
 
 export const metadata = {
-  title: "GRDN Match : un cross-sell qui a du sens",
+  title: "Match : un cross-sell qui a du sens",
   description:
     "Étude de cas : un moteur de cross-sell par scoring sur les métafields Shopify, au panier et au checkout. +8 % de CA chez Animaux Vie & Santé."
 };
@@ -49,14 +49,14 @@ export default function MatchCaseStudy() {
   return (
     <AppCase
       num="04"
-      name="GRDN Match"
+      name="Match"
       hook="Le bon produit complémentaire, pas le premier venu."
       lede="Un moteur de cross-sell par scoring sur les métafields produits, affiché dans le panier et jusqu'au checkout."
       tone="accent"
       heroVisual={score}
       fiche={[
         ["Contexte", "Besoin réel sur la boutique Animaux Vie & Santé"],
-        ["Cadre", "Alternance · version publique éditée par GRDN"],
+        ["Cadre", "Alternance chez Animaux Vie & Santé"],
         ["Rôle", "Conception, dev et mise en production"]
       ]}
       stack={["Shopify", "Extensions panier & checkout", "Métafields", "Backend Railway"]}
@@ -114,7 +114,7 @@ export default function MatchCaseStudy() {
         "Une bonne reco, c'est d'abord des produits bien décrits.",
         "Mesurer le CA attribué, c'est ce qui rend la reco défendable."
       ]}
-      next={{ href: "/etudes-de-cas/grdn-bridge", label: "Étude suivante", num: "05", title: "GRDN Bridge : des prix d'abonnement toujours justes" }}
+      next={{ href: "/etudes-de-cas/grdn-bridge", label: "Étude suivante", num: "05", title: "Bridge : des prix d'abonnement toujours justes" }}
     />
   );
 }
