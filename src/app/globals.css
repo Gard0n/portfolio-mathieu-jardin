@@ -3,10 +3,10 @@
 @tailwind utilities;
 
 :root {
-  --bg: #f7f5f2;
-  --surface: #ffffff;
+  --bg: #f1eadf;
+  --surface: #faf6ef;
   --text: #2a2a2a;
-  --muted: #8c8c8c;
+  --muted: #6b665e;
   --accent: #87a08d;
   --accent-hover: #5c7a63;
   --accent-2: #2c5282;
@@ -60,7 +60,7 @@ body {
   @apply bg-bg text-text font-sans antialiased;
   background-image: radial-gradient(circle at 15% 10%, rgba(30, 58, 95, 0.08), transparent 45%),
     radial-gradient(circle at 85% 0%, rgba(135, 160, 141, 0.07), transparent 45%),
-    linear-gradient(120deg, rgba(255, 255, 255, 0.9), rgba(247, 245, 242, 0.9)),
+    linear-gradient(120deg, rgba(243, 236, 225, 0.92), rgba(238, 230, 217, 0.92)),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.22'/%3E%3C/svg%3E");
   background-repeat: no-repeat, no-repeat, no-repeat, repeat;
   background-size: auto, auto, auto, 180px 180px;
