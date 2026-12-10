@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Card } from "@/components/Card";
 import { Section } from "@/components/Section";
@@ -5,10 +6,10 @@ import { Squiggle } from "@/components/Squiggle";
 import { siteContent } from "@/content/siteContent";
 
 const metrics = [
-  { value: "40 000", label: "abonnés newsletter" },
-  { value: "50%", label: "taux d'ouverture" },
-  { value: "4 mois", label: "migration Shopify" },
-  { value: "1 boutique", label: "Shopify pilotée" }
+  { value: "+49 %", label: "de commandes en 2026" },
+  { value: "82,5 %", label: "de clients récurrents" },
+  { value: "×2,7", label: "abonnés actifs en un an" },
+  { value: "3", label: "apps Shopify maison" }
 ];
 
 const availability = [
@@ -86,6 +87,12 @@ export default function HomePage() {
             <p className="mt-1 text-xs text-muted">{m.label}</p>
           </div>
         ))}
+        <p className="w-full border-t border-border px-6 py-3 text-center font-mono text-[11px] text-muted">
+          Réalisé en alternance chez Animaux Vie &amp; Santé · janv.–nov. 2026 face à 2025 ·{" "}
+          <Link href="/etudes-de-cas/un-an-sur-shopify-avs" className="underline decoration-accent underline-offset-4 hover:text-text">
+            voir l&apos;étude de cas
+          </Link>
+        </p>
       </section>
 
       <Section title="Ils en parlent" description="Retours de personnes avec qui j'ai travaillé.">

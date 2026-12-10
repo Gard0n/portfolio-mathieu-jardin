@@ -23,7 +23,8 @@ const config: Config = {
         danger: "var(--danger)"
       },
       fontFamily: {
-        sans: ["var(--font-sans)", "ui-sans-serif", "system-ui"]
+        sans: ["var(--font-sans)", "ui-sans-serif", "system-ui"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"]
       },
       boxShadow: {
         soft: "0 10px 30px -15px rgb(0 0 0 / 0.3)",

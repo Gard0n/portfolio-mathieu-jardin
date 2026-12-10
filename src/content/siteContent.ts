@@ -6,7 +6,7 @@ export const siteContent = {
   nav: [
     { label: "Accueil", href: "/" },
     { label: "À propos", href: "/about" },
-    { label: "Projets", href: "/projects" },
+    { label: "Études de cas", href: "/etudes-de-cas" },
     { label: "Produits", href: "/apps" },
     { label: "Services", href: "/services" },
     { label: "Contact", href: "/contact" }
@@ -14,7 +14,7 @@ export const siteContent = {
   home: {
     ...contentJson.home,
     ctas: [
-      { label: "Voir les projets", href: "/projects" },
+      { label: "Voir les études de cas", href: "/etudes-de-cas" },
       { label: "Mes services", href: "/services" }
     ],
     specialties: ["Shopify (Liquid)", "Email Marketing", "Stratégie e-commerce"]

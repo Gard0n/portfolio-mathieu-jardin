@@ -223,6 +223,24 @@ export default function ServicesPage() {
         </div>
       </Section>
 
+      <section className="grid items-center gap-6 rounded-[32px_32px_32px_8px] bg-structure p-8 md:grid-cols-[1.4fr_0.6fr] md:p-10">
+        <div>
+          <p className="font-mono text-xs uppercase tracking-[0.08em] text-bg/70">/ nouveau · sur devis</p>
+          <h2 className="mt-2 text-2xl font-semibold text-bg md:text-3xl">App Shopify sur mesure</h2>
+          <p className="mt-2 text-sm text-bg/80">
+            Quand aucune app du store ne colle : un outil construit pour ta boutique, avec des frais maîtrisés et un contrôle complet.
+          </p>
+        </div>
+        <TrackedLink
+          href="/services/app-sur-mesure"
+          event="cta_click"
+          eventParams={{ cta: "app_sur_mesure", location: "services_highlight" }}
+          className="justify-self-start rounded-full bg-bg px-6 py-3 text-sm font-semibold text-structure transition hover:opacity-90 md:justify-self-end"
+        >
+          Découvrir →
+        </TrackedLink>
+      </section>
+
       <Section title="FAQ" description="Les questions qu'on me pose souvent.">
         <div className="space-y-3">
           {faqs.map((faq) => (
