@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 export const metadata = {
   title: "Le labo",
   description:
-    "Les projets perso de Mathieu Jardin : des outils construits pour un vrai besoin, testés pour de vrai. Nexus, Bullet Journal."
+    "Les projets perso de Mathieu Jardin : des outils construits pour un vrai besoin, testés pour de vrai. Nexus, Bullet Journal, GRDN Music."
 };
 
 const principles = [
@@ -49,8 +49,55 @@ const projects = [
     learn: "Se servir de son propre outil, c'est le meilleur test qui existe.",
     stack: ["JavaScript", "PWA", "100 % local"],
     tone: "accent" as const
+  },
+  {
+    n: "03",
+    name: "GRDN Music",
+    status: "projet perso · v0.2 · Android",
+    img: null,
+    idea: "Un lecteur de musique Android pour écouter et ranger ma propre bibliothèque.",
+    problem:
+      "Je voulais une appli qui me convienne vraiment, pas un outil bridé par un abonnement. Et surtout avoir ma musique, pas juste un accès à un catalogue.",
+    how: [
+      "Elle lit la musique stockée sur le téléphone : paroles synchronisées, égaliseur 10 bandes, fondu enchaîné, minuteur de sommeil et Android Auto",
+      "Elle range la bibliothèque toute seule : infos d'albums vérifiées, albums manquants ou incomplets signalés, nouveaux fichiers repérés",
+      "On peut ajouter de la musique directement depuis l'appli, en cherchant un artiste ou un album"
+    ],
+    learn: "Avancer par petites étapes validées, avec des tests à chaque build, plutôt que tout coder d'un coup.",
+    stack: ["Kotlin", "Jetpack Compose", "Media3", "Room"],
+    tone: "surface" as const
   }
 ];
+
+const bars = [38, 64, 92, 70, 48, 80, 100, 58, 74, 42];
+
+function PlayerVisual() {
+  return (
+    <div
+      aria-hidden
+      className="flex aspect-[16/10] w-full flex-col justify-between rounded-[24px_24px_24px_6px] border border-border bg-structure p-7 text-bg shadow-[16px_16px_0_var(--accent)]"
+    >
+      <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.08em] opacity-70">
+        <span>bibliothèque locale</span>
+        <span>10 bandes</span>
+      </div>
+      <div className="flex h-1/2 items-end gap-2">
+        {bars.map((h, k) => (
+          <span key={k} className="flex-1 rounded-t-md bg-accent" style={{ height: `${h}%` }} />
+        ))}
+      </div>
+      <div className="space-y-2">
+        <div className="h-1.5 w-full rounded-full bg-bg/20">
+          <div className="h-1.5 w-2/5 rounded-full bg-bg" />
+        </div>
+        <div className="flex justify-between font-mono text-[11px] opacity-70">
+          <span>1:42</span>
+          <span>4:05</span>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 function Label({ children }: { children: React.ReactNode }) {
   return <p className="mt-3 font-mono text-xs uppercase tracking-[0.06em] text-ink">/ {children}</p>;
@@ -124,6 +171,7 @@ export default function LabPage() {
             </div>
             <div className={cn("min-w-0 space-y-6", i % 2 === 1 && "md:order-1")}>
               <div className="pb-4 pr-4">
+                {p.img ? (
                 <Image
                   src={p.img}
                   alt={`Capture de ${p.name}`}
@@ -134,6 +182,9 @@ export default function LabPage() {
                     p.tone === "accent" ? "shadow-[16px_16px_0_var(--structure)]" : "shadow-[16px_16px_0_var(--accent)]"
                   )}
                 />
+                ) : (
+                  <PlayerVisual />
+                )}
               </div>
               <blockquote className="m-0 border-l-[3px] border-accent pl-5 text-xl leading-snug text-structure">« {p.learn} »</blockquote>
               <div className="flex flex-wrap gap-1.5">
