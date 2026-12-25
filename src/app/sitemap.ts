@@ -17,6 +17,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/labo",
     "/services",
     "/services/app-sur-mesure",
+    "/services/creer-boutique-shopify-lille",
+    "/services/migration-prestashop-woocommerce-shopify",
+    "/services/ameliorer-boutique-shopify",
+    "/diagnostic",
     "/contact"
   ];
   return staticRoutes.map((route) => ({

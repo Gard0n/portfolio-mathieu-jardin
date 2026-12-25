@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Squiggle } from "@/components/Squiggle";
 import { TrackedLink } from "@/components/TrackedLink";
+import { AutresBesoins } from "@/components/besoin/BesoinKit";
 import { Bullets, SectionTitle, Steps } from "@/components/case/CaseKit";
 
 export const metadata = {
@@ -113,6 +114,8 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+
+      <AutresBesoins title="Dis-moi où tu en es." />
 
       <section aria-label="Pack vedette" className="grid items-center gap-10 rounded-[40px_40px_40px_10px] bg-structure p-8 md:grid-cols-[1.5fr_1fr] md:p-12">
         <div className="min-w-0">
