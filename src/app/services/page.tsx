@@ -5,7 +5,8 @@ import { AutresBesoins } from "@/components/besoin/BesoinKit";
 import { Bullets, SectionTitle, Steps } from "@/components/case/CaseKit";
 
 export const metadata = {
-  title: "Services",
+  title: "Services et tarifs Shopify, freelance à Lille",
+  alternates: { canonical: "/services/" },
   description:
     "Création et migration Shopify, newsletter, stratégie e-commerce, maintenance, formation et apps sur mesure. Missions freelance pour TPE, PME et créateurs."
 };

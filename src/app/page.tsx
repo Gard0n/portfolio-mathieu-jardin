@@ -5,6 +5,11 @@ import { Squiggle } from "@/components/Squiggle";
 import { Loop, Numeral, Pill, SectionTitle } from "@/components/case/CaseKit";
 import { cn } from "@/lib/utils";
 
+export const metadata = {
+  title: { absolute: "Freelance Shopify à Lille : création, migration, amélioration - GRDN" },
+  alternates: { canonical: "/" }
+};
+
 const ticker = [
   "+49 % de commandes",
   "82,5 % de clients récurrents",

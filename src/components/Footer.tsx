@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { TrackedLink } from "@/components/TrackedLink";
+import { GererCookies } from "@/components/Consentement";
 import { siteContent } from "@/content/siteContent";
 
 export function Footer() {
@@ -26,6 +27,11 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/diagnostic" className="text-text/80 hover:text-structure">
+                Diagnostic gratuit
+              </Link>
+            </li>
           </ul>
         </nav>
         <div className="space-y-2">
@@ -49,6 +55,11 @@ export function Footer() {
         </div>
       </div>
       <div className="mx-auto w-full max-w-6xl border-t border-border px-6 py-5 font-mono text-[11px] text-muted">
+        <p className="mb-3 flex flex-wrap gap-x-5 gap-y-2 text-xs">
+          <Link href="/mentions-legales" className="py-1 hover:text-structure">Mentions légales</Link>
+          <Link href="/confidentialite" className="py-1 hover:text-structure">Confidentialité</Link>
+          <GererCookies className="py-1 hover:text-structure" />
+        </p>
         © {new Date().getFullYear()} {siteContent.site.name} · Mathieu Jardin, micro-entrepreneur
       </div>
     </footer>
