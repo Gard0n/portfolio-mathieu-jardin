@@ -2,7 +2,6 @@ import Link from "next/link";
 import { Squiggle } from "@/components/Squiggle";
 import { TrackedLink } from "@/components/TrackedLink";
 import { SectionTitle } from "@/components/case/CaseKit";
-import { siteContent } from "@/content/siteContent";
 import { cn } from "@/lib/utils";
 
 /* Briques partagées des pages « par besoin » (création, migration, amélioration) et du diagnostic. */
@@ -171,17 +170,47 @@ export function FinalCta({ title, line, cta, location }: { title: string; line: 
   );
 }
 
-/** Données structurées : dit à Google quel service, par qui, où. */
-export function ServiceJsonLd({ name, description, path, price }: { name: string; description: string; path: string; price: number }) {
-  const data = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name,
-    description,
-    url: `${siteContent.site.url}${path}/`,
-    areaServed: ["Lille", "Hauts-de-France", "France"],
-    provider: { "@type": "Person", name: "Mathieu Jardin", url: siteContent.site.url },
-    offers: { "@type": "Offer", priceCurrency: "EUR", priceSpecification: { "@type": "PriceSpecification", minPrice: price, priceCurrency: "EUR" } }
-  };
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
+
+/** Les réponses directes, en haut de page : utiles au visiteur pressé, et faciles à citer. */
+export function EnBref({ title, items }: { title: string; items: [string, string][] }) {
+  return (
+    <section aria-labelledby="enbref">
+      <h2 id="enbref" className="text-2xl font-semibold tracking-[-0.02em] md:text-3xl">{title}</h2>
+      <dl className="mt-6 grid gap-x-10 md:grid-cols-2">
+        {items.map(([q, a]) => (
+          <div key={q} className="border-t border-structure/30 py-5">
+            <dt className="text-lg font-semibold text-structure">{q}</dt>
+            <dd className="mt-1.5 text-text">{a}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  );
+}
+
+/** Qui parle, depuis quand, et sur quoi il s'appuie. */
+export function Signature({ maj, sources }: { maj: string; sources: [string, string][] }) {
+  return (
+    <aside aria-label="Auteur et sources" className="border-t border-border pt-6 text-base text-text">
+      <p className="text-text">
+        Écrit par{" "}
+        <Link href="/about" className="font-semibold text-structure underline decoration-accent decoration-2 underline-offset-4">
+          Mathieu Jardin
+        </Link>
+        , freelance Shopify à Lille. Mis à jour le {maj}.
+      </p>
+      <p className="mt-2 text-text">
+        Sources :{" "}
+        {sources.map(([l, h], i) => (
+          <span key={h}>
+            {i ? ", " : ""}
+            <a href={h} target="_blank" rel="noreferrer" className="underline decoration-accent underline-offset-4">
+              {l}
+            </a>
+          </span>
+        ))}
+        .
+      </p>
+    </aside>
+  );
 }

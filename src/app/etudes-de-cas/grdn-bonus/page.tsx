@@ -1,11 +1,14 @@
 import { AppCase } from "@/components/case/AppCase";
 import { Figure, Steps } from "@/components/case/CaseKit";
+import { EtudeJsonLd, FilJsonLd, seo } from "@/lib/seo";
 
-export const metadata = {
-  title: "Bonus : le cadeau automatique",
+export const metadata = seo({
+  title: "Bonus : app Shopify de cadeau automatique",
   description:
-    "Étude de cas : une app Shopify qui ajoute automatiquement un produit offert au panier selon des règles. Environ 200 cadeaux distribués chez Animaux Vie & Santé."
-};
+    "Étude de cas d'une app Shopify qui ajoute un cadeau au panier selon des règles. Environ 200 cadeaux distribués, sans oubli ni ajout à la main.",
+  path: "/etudes-de-cas/grdn-bonus",
+  article: { publie: "2026-12-10", modifie: "2026-12-10" }
+});
 
 function Chip({ children }: { children: React.ReactNode }) {
   return <span className="rounded-md bg-bg/15 px-2 py-0.5">{children}</span>;
@@ -29,6 +32,7 @@ const rule = (
 
 export default function BonusCaseStudy() {
   return (
+    <>
     <AppCase
       num="03"
       name="Bonus"
@@ -87,5 +91,15 @@ export default function BonusCaseStudy() {
       ]}
       next={{ href: "/etudes-de-cas/grdn-match", label: "Étude suivante", num: "04", title: "Match : un cross-sell qui a du sens" }}
     />
+      <EtudeJsonLd
+        titre="Bonus : app Shopify de cadeau automatique"
+        description="Étude de cas d'une app Shopify qui ajoute un cadeau au panier selon des règles. Environ 200 cadeaux distribués, sans oubli ni ajout à la main."
+        path="/etudes-de-cas/grdn-bonus"
+        publie="2026-12-10"
+        modifie="2026-12-10"
+        image="/etudes/checkout-match-bonus.jpg"
+      />
+      <FilJsonLd pages={[["Études de cas", "/etudes-de-cas"], ["Bonus : app Shopify de cadeau automatique", "/etudes-de-cas/grdn-bonus"]]} />
+    </>
   );
 }

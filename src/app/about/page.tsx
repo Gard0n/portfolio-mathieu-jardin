@@ -4,12 +4,14 @@ import { Squiggle } from "@/components/Squiggle";
 import { Button } from "@/components/Button";
 import { Bullets, Eyebrow, SectionTitle } from "@/components/case/CaseKit";
 import { cn } from "@/lib/utils";
+import { seo } from "@/lib/seo";
 
-export const metadata = {
-  title: "À propos",
+export const metadata = seo({
+  title: "Mathieu Jardin, freelance Shopify à Lille",
   description:
-    "Mathieu Jardin, développeur Shopify et stratège e-commerce freelance basé à Lille. Parcours, formation, compétences et projets perso."
-};
+    "Qui est Mathieu Jardin : développeur Shopify et stratège e-commerce freelance à Lille. Parcours, formation, compétences et projets perso.",
+  path: "/about"
+});
 
 const timeline = [
   {

@@ -2,12 +2,15 @@ import Image from "next/image";
 import { BackLink, CaseCta, Figure, Quotes, SectionTitle } from "@/components/case/CaseKit";
 import { Squiggle } from "@/components/Squiggle";
 import { cn } from "@/lib/utils";
+import { EtudeJsonLd, FilJsonLd, seo } from "@/lib/seo";
 
-export const metadata = {
-  title: "Reprendre une newsletter de 40 000 contacts",
+export const metadata = seo({
+  title: "Étude de cas : une newsletter de 40 000 contacts",
   description:
-    "Étude de cas : bascule par paliers d'une newsletter de 40 000 contacts, nettoyage de la base, puis 3 emails par semaine. 42,6 % d'ouverture moyenne."
-};
+    "Reprendre une newsletter de 40 000 contacts sans la casser : bascule par paliers, nettoyage, 3 emails par semaine et 42,6 % d'ouverture moyenne.",
+  path: "/etudes-de-cas/newsletter-chat-avs",
+  article: { publie: "2026-12-10", modifie: "2026-12-10" }
+});
 
 const ramp = [
   { label: "2 août", value: 2995, kind: "ramp" },
@@ -211,6 +214,15 @@ export default function NewsletterCaseStudy() {
         href="/contact"
         next={{ href: "/etudes-de-cas/grdn-bonus", label: "Étude suivante", num: "03", title: "Bonus : le cadeau automatique" }}
       />
+      <EtudeJsonLd
+        titre="Étude de cas : une newsletter de 40 000 contacts"
+        description="Reprendre une newsletter de 40 000 contacts sans la casser : bascule par paliers, nettoyage, 3 emails par semaine et 42,6 % d'ouverture moyenne."
+        path="/etudes-de-cas/newsletter-chat-avs"
+        publie="2026-12-10"
+        modifie="2026-12-10"
+        image="/etudes/newsletter-avs.jpg"
+      />
+      <FilJsonLd pages={[["Études de cas", "/etudes-de-cas"], ["Étude de cas : une newsletter de 40 000 contacts", "/etudes-de-cas/newsletter-chat-avs"]]} />
     </div>
   );
 }

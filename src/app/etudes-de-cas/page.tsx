@@ -3,12 +3,14 @@ import Link from "next/link";
 import { Squiggle } from "@/components/Squiggle";
 import { Numeral, Pill } from "@/components/case/CaseKit";
 import { cn } from "@/lib/utils";
+import { seo } from "@/lib/seo";
 
-export const metadata = {
-  title: "Études de cas",
+export const metadata = seo({
+  title: "Études de cas Shopify, chiffres compris",
   description:
-    "Ce que j'ai construit et ce que ça a donné : un an sur Shopify chez Animaux Vie & Santé, une newsletter de 40 000 contacts, et 3 apps Shopify maison."
-};
+    "Cinq études de cas Shopify réalisées en alternance : une boutique suivie pendant un an, une newsletter de 40 000 contacts et trois apps maison.",
+  path: "/etudes-de-cas"
+});
 
 const ticker = [
   "+49 % de commandes",

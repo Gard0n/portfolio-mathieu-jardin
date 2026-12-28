@@ -3,11 +3,14 @@ import { Squiggle } from "@/components/Squiggle";
 import { TrackedLink } from "@/components/TrackedLink";
 import { SectionTitle, Steps } from "@/components/case/CaseKit";
 import { siteContent } from "@/content/siteContent";
+import { seo } from "@/lib/seo";
 
-export const metadata = {
-  title: "Contact",
-  description: "Disponible pour des missions freelance Shopify et e-commerce. Réponse sous 24h, basé à Lille, remote possible."
-};
+export const metadata = seo({
+  title: "Contacter un freelance Shopify à Lille",
+  description:
+    "Une boutique à créer, à migrer ou à améliorer ? Écris-moi en quelques lignes, je réponds sous 24h. Basé à Lille, à distance partout en France.",
+  path: "/contact"
+});
 
 const links = [
   { label: "email", value: siteContent.site.email, href: `mailto:${siteContent.site.email}`, external: false },

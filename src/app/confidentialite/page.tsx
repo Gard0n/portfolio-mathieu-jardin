@@ -1,13 +1,14 @@
-import type { Metadata } from "next";
 import { GererCookies } from "@/components/Consentement";
 import { legal } from "@/content/legal";
 import { siteContent } from "@/content/siteContent";
+import { seo } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = seo({
   title: "Confidentialité et cookies",
-  description: "Ce que grdn.fr fait de tes données : formulaire de contact, diagnostic et mesure d'audience.",
-  alternates: { canonical: "/confidentialite/" }
-};
+  description:
+    "Ce que grdn.fr fait de tes données : formulaire de contact, diagnostic et mesure d'audience.",
+  path: "/confidentialite"
+});
 
 const parties: [string, string[]][] = [
   [

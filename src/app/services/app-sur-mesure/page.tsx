@@ -2,12 +2,14 @@ import Link from "next/link";
 import { Squiggle } from "@/components/Squiggle";
 import { TrackedLink } from "@/components/TrackedLink";
 import { SectionTitle, Steps } from "@/components/case/CaseKit";
+import { FilJsonLd, seo, ServiceJsonLd } from "@/lib/seo";
 
-export const metadata = {
-  title: "App Shopify sur mesure",
+export const metadata = seo({
+  title: "Développeur d'app Shopify sur mesure",
   description:
-    "Développement d'app Shopify sur mesure : des frais maîtrisés et un contrôle complet. Ce qu'on peut construire, ce que ça demande, et comment ça se passe."
-};
+    "Quand faire développer une app Shopify sur mesure, ce que ça demande et comment ça se passe. Comparé à une app du store, avec trois exemples réels.",
+  path: "/services/app-sur-mesure"
+});
 
 const compare: [string, string, string][] = [
   ["Coût", "Abonnement mensuel, souvent indexé sur ton volume de commandes", "Un développement, puis un hébergement léger et la maintenance"],
@@ -227,6 +229,8 @@ export default function CustomAppPage() {
           En parler <span aria-hidden>→</span>
         </TrackedLink>
       </section>
+      <ServiceJsonLd name="Développement d'app Shopify sur mesure" description="Conception et développement d'une app Shopify sur mesure, sur devis après cadrage." path="/services/app-sur-mesure" />
+      <FilJsonLd pages={[["Services", "/services"], ["App sur mesure", "/services/app-sur-mesure"]]} />
     </div>
   );
 }

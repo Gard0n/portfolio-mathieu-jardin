@@ -1,11 +1,14 @@
 import { AppCase } from "@/components/case/AppCase";
 import { cn } from "@/lib/utils";
+import { EtudeJsonLd, FilJsonLd, seo } from "@/lib/seo";
 
-export const metadata = {
-  title: "Bridge : des prix d'abonnement toujours justes",
+export const metadata = seo({
+  title: "Bridge : synchroniser Shopify et Recharge",
   description:
-    "Étude de cas : une app qui répercute les remises Shopify sur les prix d'abonnement Recharge, en lecture seule côté catalogue."
-};
+    "Étude de cas d'une app qui reporte les remises Shopify sur les prix d'abonnement Recharge, sans jamais modifier le catalogue.",
+  path: "/etudes-de-cas/grdn-bridge",
+  article: { publie: "2026-12-10", modifie: "2026-12-10" }
+});
 
 function Node({ title, sub, variant }: { title: string; sub: string; variant: "plain" | "accent" | "strong" }) {
   return (
@@ -76,6 +79,7 @@ const how = (
 
 export default function BridgeCaseStudy() {
   return (
+    <>
     <AppCase
       num="05"
       name="Bridge"
@@ -111,5 +115,14 @@ export default function BridgeCaseStudy() {
       ]}
       next={{ href: "/etudes-de-cas", label: "Retour", num: "↩", title: "Toutes les études de cas" }}
     />
+      <EtudeJsonLd
+        titre="Bridge : synchroniser Shopify et Recharge"
+        description="Étude de cas d'une app qui reporte les remises Shopify sur les prix d'abonnement Recharge, sans jamais modifier le catalogue."
+        path="/etudes-de-cas/grdn-bridge"
+        publie="2026-12-10"
+        modifie="2026-12-10"
+      />
+      <FilJsonLd pages={[["Études de cas", "/etudes-de-cas"], ["Bridge : synchroniser Shopify et Recharge", "/etudes-de-cas/grdn-bridge"]]} />
+    </>
   );
 }

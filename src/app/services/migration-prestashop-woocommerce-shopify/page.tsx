@@ -1,18 +1,16 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { SectionTitle } from "@/components/case/CaseKit";
-import { AutresBesoins, BesoinHero, Faq, FinalCta, PartiPris, PasPourToi, ServiceJsonLd } from "@/components/besoin/BesoinKit";
+import { AutresBesoins, BesoinHero, EnBref, Faq, FinalCta, PartiPris, PasPourToi, Signature } from "@/components/besoin/BesoinKit";
 import { Choix, type Cas } from "@/components/besoin/Choix";
+import { FilJsonLd, seo, ServiceJsonLd } from "@/lib/seo";
 
-const path = "/services/migration-prestashop-woocommerce-shopify";
-const description =
-  "Migrer de PrestaShop ou WooCommerce vers Shopify sans perdre tes pages Google : ce qui passe, ce qui ne passe pas, les étapes et le prix, dès 800 €. Freelance à Lille.";
 
-export const metadata: Metadata = {
-  title: "Passer de PrestaShop ou WooCommerce à Shopify",
-  description,
-  alternates: { canonical: `${path}/` }
-};
+export const metadata = seo({
+  title: "Migrer de PrestaShop ou WooCommerce à Shopify",
+  description:
+    "Migrer de PrestaShop ou WooCommerce à Shopify : ce qui passe, ce qui ne passe pas, les redirections pour Google, les étapes et le prix, dès 800 €.",
+  path: "/services/migration-prestashop-woocommerce-shopify"
+});
 
 const redirections: [string, string][] = [
   ["/12-bougies/48-bougie-figuier.html", "/products/bougie-figuier"],
@@ -124,6 +122,16 @@ export default function MigrationPage() {
         </figure>
       </BesoinHero>
 
+      <EnBref
+        title="Migrer vers Shopify, en bref"
+        items={[
+          ["Qu'est-ce qui suit ?", "Les produits, les clients et les commandes passées. Le blog et les avis aussi, avec plus de travail."],
+          ["Qu'est-ce qui ne suit pas ?", "Les mots de passe des clients, les modules PrestaShop ou plugins WooCommerce, et parfois les abonnements en cours."],
+          ["Est-ce que je perds mon référencement ?", "Pas si chaque ancienne page importante est redirigée vers la nouvelle. Des variations restent possibles pendant quelques semaines."],
+          ["Prix et délai ?", "À partir de 800 €, en 2 à 3 semaines pour un petit catalogue propre. Plus avec un gros catalogue, un blog fourni ou des abonnements."]
+        ]}
+      />
+
       <section aria-labelledby="passe" className="space-y-8">
         <SectionTitle eyebrow="ce qui te suit" title="Ce qui passe, et ce qui reste sur le trottoir." id="passe" />
         <div className="grid gap-6 lg:grid-cols-3">
@@ -210,9 +218,11 @@ export default function MigrationPage() {
           ["Shopify, ce n'est pas plus cher ?", "Parfois si, parfois non. On compare avec ce que tu paies vraiment aujourd'hui : hébergement, modules, dépannages. Si le calcul est mauvais, tu le sauras."]
         ]}
       />
+      <Signature maj="28 décembre 2026" sources={[["aide Shopify sur la migration", "https://help.shopify.com/fr/manual/migrating-to-shopify"], ["aide Shopify sur l'import des clients", "https://help.shopify.com/fr/manual/customers/import-export-customers"]]} />
       <AutresBesoins current="migrer" />
       <FinalCta title="Envoie-moi l'adresse de ton site." line="Je te dis si ça vaut le coup de bouger. Réponse sous 24h." cta="Écrire à Mathieu" location="migrer_bottom" />
-      <ServiceJsonLd name="Migration PrestaShop ou WooCommerce vers Shopify" description={description} path={path} price={800} />
+      <ServiceJsonLd name="Migration PrestaShop ou WooCommerce vers Shopify" description="Migrer de PrestaShop ou WooCommerce à Shopify : ce qui passe, ce qui ne passe pas, les redirections pour Google, les étapes et le prix, dès 800 €." path="/services/migration-prestashop-woocommerce-shopify" price={800} />
+      <FilJsonLd pages={[["Services", "/services"], ["Migrer à Shopify", "/services/migration-prestashop-woocommerce-shopify"]]} />
     </div>
   );
 }

@@ -40,7 +40,7 @@ export function CoutBoutique() {
   const frais = ventes * (SHOPIFY.fixe + panier * SHOPIFY.taux);
   return (
     <div className={card}>
-      <h3 className="text-2xl font-semibold tracking-[-0.02em]">Ce que Shopify te coûte par mois</h3>
+      <h2 className="text-2xl font-semibold tracking-[-0.02em]">Ce que Shopify te coûte par mois</h2>
       <Curseur label="Commandes par mois" value={ventes} onChange={setVentes} min={0} max={200} step={5} show={nombre(ventes)} />
       <Curseur label="Panier moyen" value={panier} onChange={setPanier} min={10} max={150} step={5} show={euro(panier)} />
       <label className="flex min-h-[44px] cursor-pointer items-center gap-3 text-base text-text">

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EtudeJsonLd, FilJsonLd, seo } from "@/lib/seo";
 import {
   Bullets,
   CaseCta,
@@ -15,11 +16,13 @@ import {
   StatTiles
 } from "@/components/case/CaseKit";
 
-export const metadata = {
-  title: "Un an sur Shopify chez Animaux Vie & Santé",
+export const metadata = seo({
+  title: "Étude de cas : un an sur une boutique Shopify",
   description:
-    "Étude de cas : deux sites réunis en une boutique Shopify, puis un an d'améliorations continues. +49 % de commandes, 82,5 % de clients récurrents."
-};
+    "Deux sites réunis sur Shopify, puis un an d'améliorations : +49 % de commandes et 82,5 % de clients récurrents. Ce qui a marché, et ce qui a baissé.",
+  path: "/etudes-de-cas/un-an-sur-shopify-avs",
+  article: { publie: "2026-12-10", modifie: "2026-12-10" }
+});
 
 const SHOTS = {
   splash: { src: "/etudes/splash-chien-chat.jpg", width: 1411, height: 840, alt: "Page d'entrée : le visiteur choisit l'univers chien ou chat", caption: "L'entrée du site : on choisit son univers." },
@@ -306,9 +309,18 @@ export default function AvsShopifyCaseStudy() {
         title="Ta boutique tourne, mais plus personne ne l'améliore ?"
         line="Maintenance & Retainer · à partir de 500 €/mois · point mensuel"
         button="Voir l'offre"
-        href="/services"
+        href="/services/ameliorer-boutique-shopify"
         next={{ href: "/etudes-de-cas/newsletter-chat-avs", label: "Étude suivante", num: "02", title: "Newsletter Chat : reprendre une base sans la casser" }}
       />
+      <EtudeJsonLd
+        titre="Étude de cas : un an sur une boutique Shopify"
+        description="Deux sites réunis sur Shopify, puis un an d'améliorations : +49 % de commandes et 82,5 % de clients récurrents. Ce qui a marché, et ce qui a baissé."
+        path="/etudes-de-cas/un-an-sur-shopify-avs"
+        publie="2026-12-10"
+        modifie="2026-12-10"
+        image="/etudes/accueil-chien.jpg"
+      />
+      <FilJsonLd pages={[["Études de cas", "/etudes-de-cas"], ["Étude de cas : un an sur une boutique Shopify", "/etudes-de-cas/un-an-sur-shopify-avs"]]} />
     </div>
   );
 }

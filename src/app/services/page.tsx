@@ -3,13 +3,14 @@ import { Squiggle } from "@/components/Squiggle";
 import { TrackedLink } from "@/components/TrackedLink";
 import { AutresBesoins } from "@/components/besoin/BesoinKit";
 import { Bullets, SectionTitle, Steps } from "@/components/case/CaseKit";
+import { seo } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = seo({
   title: "Services et tarifs Shopify, freelance à Lille",
-  alternates: { canonical: "/services/" },
   description:
-    "Création et migration Shopify, newsletter, stratégie e-commerce, maintenance, formation et apps sur mesure. Missions freelance pour TPE, PME et créateurs."
-};
+    "Création et migration dès 800 €, audit dès 300 €, suivi dès 500 €/mois, formation à 200 € la session : les tarifs d'un freelance Shopify à Lille.",
+  path: "/services"
+});
 
 const featured = [
   "Boutique Shopify personnalisée (thème + apps)",
@@ -72,7 +73,7 @@ const faqs = [
   },
   {
     q: "Tu travailles en remote ?",
-    a: "Oui, à 100 %. Je suis basé à Lille mais je travaille avec des clients partout en France. Les échanges se font par visio, email ou messagerie selon ta préférence."
+    a: "Oui, partout en France, par visio, email ou messagerie. Et si tu es près de Lille, on peut aussi se voir en vrai."
   },
   {
     q: "Les tarifs sont fixes ?",
@@ -80,7 +81,7 @@ const faqs = [
   },
   {
     q: "Tu peux intervenir sur une boutique existante ?",
-    a: "Oui, c'est même la majorité des cas : migration, refonte partielle, ajout de fonctionnalités, audit. Je m'adapte à l'existant."
+    a: "Oui : migration, refonte partielle, ajout de fonctionnalités, audit. Je m'adapte à l'existant."
   },
   {
     q: "Quel est le délai de réponse ?",

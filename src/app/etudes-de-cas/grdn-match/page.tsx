@@ -1,12 +1,15 @@
 import { AppCase } from "@/components/case/AppCase";
 import { Figure, Steps } from "@/components/case/CaseKit";
 import { cn } from "@/lib/utils";
+import { EtudeJsonLd, FilJsonLd, seo } from "@/lib/seo";
 
-export const metadata = {
-  title: "Match : un cross-sell qui a du sens",
+export const metadata = seo({
+  title: "Match : app de cross-sell Shopify sur mesure",
   description:
-    "Étude de cas : un moteur de cross-sell par scoring sur les métafields Shopify, au panier et au checkout. +8 % de CA chez Animaux Vie & Santé."
-};
+    "Étude de cas d'une app de cross-sell Shopify qui recommande les bons produits au panier et au checkout, à partir des métafields. +8 % de CA.",
+  path: "/etudes-de-cas/grdn-match",
+  article: { publie: "2026-12-10", modifie: "2026-12-10" }
+});
 
 const candidates = [
   { name: "Propolis en Spray", width: 92, top: true },
@@ -47,6 +50,7 @@ const score = (
 
 export default function MatchCaseStudy() {
   return (
+    <>
     <AppCase
       num="04"
       name="Match"
@@ -116,5 +120,15 @@ export default function MatchCaseStudy() {
       ]}
       next={{ href: "/etudes-de-cas/grdn-bridge", label: "Étude suivante", num: "05", title: "Bridge : des prix d'abonnement toujours justes" }}
     />
+      <EtudeJsonLd
+        titre="Match : app de cross-sell Shopify sur mesure"
+        description="Étude de cas d'une app de cross-sell Shopify qui recommande les bons produits au panier et au checkout, à partir des métafields. +8 % de CA."
+        path="/etudes-de-cas/grdn-match"
+        publie="2026-12-10"
+        modifie="2026-12-10"
+        image="/etudes/checkout-match-bonus.jpg"
+      />
+      <FilJsonLd pages={[["Études de cas", "/etudes-de-cas"], ["Match : app de cross-sell Shopify sur mesure", "/etudes-de-cas/grdn-match"]]} />
+    </>
   );
 }

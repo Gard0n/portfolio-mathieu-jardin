@@ -1,19 +1,17 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Loop, SectionTitle } from "@/components/case/CaseKit";
-import { AutresBesoins, BesoinHero, Faq, FinalCta, PartiPris, PasPourToi, ServiceJsonLd } from "@/components/besoin/BesoinKit";
+import { AutresBesoins, BesoinHero, EnBref, Faq, FinalCta, PartiPris, PasPourToi, Signature } from "@/components/besoin/BesoinKit";
 import { Choix, type Cas } from "@/components/besoin/Choix";
 import { UneDePlus } from "@/components/besoin/Calculs";
+import { FilJsonLd, seo, ServiceJsonLd } from "@/lib/seo";
 
-const path = "/services/ameliorer-boutique-shopify";
-const description =
-  "Ta boutique Shopify ne vend pas assez ? On cherche où ça coince, on répare dans le bon ordre et on mesure. Audit dès 300 €, suivi dès 500 €/mois. Freelance à Lille.";
 
-export const metadata: Metadata = {
-  title: "Ta boutique Shopify ne vend pas assez ? On cherche pourquoi",
-  description,
-  alternates: { canonical: `${path}/` }
-};
+export const metadata = seo({
+  title: "Boutique Shopify qui ne vend pas : quoi faire",
+  description:
+    "Ta boutique Shopify ne vend pas assez ? Les 4 blocages les plus courants, quoi faire pour chacun, et l'aide d'un freelance à Lille dès 300 €.",
+  path: "/services/ameliorer-boutique-shopify"
+});
 
 const cas: Cas[] = [
   {
@@ -105,6 +103,16 @@ export default function AmeliorerPage() {
         <UneDePlus />
       </BesoinHero>
 
+      <EnBref
+        title="Une boutique qui ne vend pas, en bref"
+        items={[
+          ["Par où commencer ?", "Regarde où tu perds les gens : ils ne viennent pas, ils partent de la fiche produit, ils abandonnent au paiement ou ils ne reviennent jamais. Chaque cas a sa réponse."],
+          ["Faut-il refaire le site ?", "Rarement en premier. Corrige d'abord ce qui bloque l'achat : livraison annoncée trop tard, fiches incomplètes, paiement jamais testé sur téléphone."],
+          ["Combien coûte un audit ?", "À partir de 300 €, avec une liste classée par priorité et une heure pour en parler. Le suivi démarre à 500 € par mois."],
+          ["Et sans payer ?", "Le diagnostic en ligne est gratuit : 10 questions, 3 priorités et une action à faire seul pour chacune."]
+        ]}
+      />
+
       <section aria-labelledby="cas" className="space-y-8">
         <SectionTitle eyebrow="où ça coince" title="Laquelle de ces phrases te ressemble ?" id="cas" />
         <Choix cas={cas} legend="Choisis ce qui te ressemble" planLabel="Ce qu'on ferait" firstLabel="À faire ce soir, sans moi" />
@@ -181,9 +189,11 @@ export default function AmeliorerPage() {
           ["Je m'engage pour combien de temps ?", "L'audit, c'est une fois. Le suivi se décide au mois."]
         ]}
       />
+      <Signature maj="28 décembre 2026" sources={[["mon étude de cas sur un an de boutique", "https://grdn.fr/etudes-de-cas/un-an-sur-shopify-avs/"], ["aide Shopify sur les paiements abandonnés", "https://help.shopify.com/fr/manual/orders/abandoned-checkouts"]]} />
       <AutresBesoins current="ameliorer" />
       <FinalCta title="Montre-moi ta boutique." line="Envoie l'adresse et ce qui t'embête. Je te réponds sous 24h, franchement." cta="Écrire à Mathieu" location="ameliorer_bottom" />
-      <ServiceJsonLd name="Audit et amélioration de boutique Shopify" description={description} path={path} price={300} />
+      <ServiceJsonLd name="Audit et amélioration de boutique Shopify" description="Ta boutique Shopify ne vend pas assez ? Les 4 blocages les plus courants, quoi faire pour chacun, et l'aide d'un freelance à Lille dès 300 €." path="/services/ameliorer-boutique-shopify" price={300} />
+      <FilJsonLd pages={[["Services", "/services"], ["Améliorer une boutique", "/services/ameliorer-boutique-shopify"]]} />
     </div>
   );
 }

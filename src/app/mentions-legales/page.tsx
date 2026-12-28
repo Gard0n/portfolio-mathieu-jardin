@@ -1,13 +1,14 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { champsManquants, legal } from "@/content/legal";
 import { siteContent } from "@/content/siteContent";
+import { seo } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = seo({
   title: "Mentions légales",
-  description: "Qui édite et qui héberge le site grdn.fr.",
-  alternates: { canonical: "/mentions-legales/" }
-};
+  description:
+    "Qui édite et qui héberge le site grdn.fr.",
+  path: "/mentions-legales"
+});
 
 export default function MentionsLegalesPage() {
   const manque = champsManquants();

@@ -1,18 +1,16 @@
-import type { Metadata } from "next";
 import { SectionTitle, Steps } from "@/components/case/CaseKit";
-import { AutresBesoins, BesoinHero, Faq, FinalCta, PartiPris, PasPourToi, ServiceJsonLd } from "@/components/besoin/BesoinKit";
+import { AutresBesoins, BesoinHero, EnBref, Faq, FinalCta, PartiPris, PasPourToi, Signature } from "@/components/besoin/BesoinKit";
 import { Choix, type Cas } from "@/components/besoin/Choix";
 import { CoutBoutique } from "@/components/besoin/Calculs";
+import { FilJsonLd, seo, ServiceJsonLd } from "@/lib/seo";
 
-const path = "/services/creer-boutique-shopify-lille";
-const description =
-  "Créer ta boutique Shopify avec un freelance à Lille : dès 800 €, 2 à 3 semaines, formation comprise dans le pack. Prix, étapes et calcul de ce que Shopify te coûte.";
 
-export const metadata: Metadata = {
+export const metadata = seo({
   title: "Créer une boutique Shopify à Lille : prix et étapes",
-  description,
-  alternates: { canonical: `${path}/` }
-};
+  description:
+    "Créer ta boutique Shopify avec un freelance à Lille : dès 800 €, en 2 à 3 semaines. Prix, étapes et calcul de ce que Shopify te coûte par mois.",
+  path: "/services/creer-boutique-shopify-lille"
+});
 
 const cas: Cas[] = [
   {
@@ -75,6 +73,16 @@ export default function CreerBoutiquePage() {
         <CoutBoutique />
       </BesoinHero>
 
+      <EnBref
+        title="Créer une boutique Shopify, en bref"
+        items={[
+          ["Combien ça coûte ?", "À partir de 800 € pour la création, ou 1 400 € avec la newsletter et la formation. Shopify s'ajoute : 36 € par mois sur la formule Basic, 27 € si tu paies à l'année, plus 1,5 % et 0,25 € par paiement en carte européenne."],
+          ["Combien de temps ?", "2 à 3 semaines pour une boutique simple, si tes produits et tes photos sont prêts."],
+          ["À qui appartient la boutique ?", "À toi. Le compte Shopify, le nom de domaine et les accès sont à ton nom."],
+          ["C'est pour qui ?", "Les commerçants, artisans et créateurs de Lille et des Hauts-de-France qui vendent déjà un peu. À distance ailleurs en France."]
+        ]}
+      />
+
       <section aria-labelledby="cas" className="space-y-8">
         <SectionTitle eyebrow="ton point de départ" title="Une boutique, ça dépend d'où tu pars." id="cas" />
         <Choix cas={cas} legend="Choisis ta situation" />
@@ -135,9 +143,11 @@ export default function CreerBoutiquePage() {
           ["On peut se voir en vrai ?", "Oui, je suis à Lille. Pour une boutique ou un atelier, voir le lieu aide même beaucoup."]
         ]}
       />
+      <Signature maj="28 décembre 2026" sources={[["tarifs Shopify", "https://www.shopify.com/fr/pricing"], ["relevé des tarifs France par La Fabrique du Net", "https://www.lafabriquedunet.fr/logiciels/tendances/shopify-prix-quels-tarifs-pour-creer-un-site-shopify"]]} />
       <AutresBesoins current="creer" />
       <FinalCta title="Tu vends quoi ?" line="Raconte-moi en trois lignes. Je te réponds sous 24h, avec un avis franc." cta="Écrire à Mathieu" location="creer_bottom" />
-      <ServiceJsonLd name="Création de boutique Shopify à Lille" description={description} path={path} price={800} />
+      <ServiceJsonLd name="Création de boutique Shopify à Lille" description="Créer ta boutique Shopify avec un freelance à Lille : dès 800 €, en 2 à 3 semaines. Prix, étapes et calcul de ce que Shopify te coûte par mois." path="/services/creer-boutique-shopify-lille" price={800} />
+      <FilJsonLd pages={[["Services", "/services"], ["Créer une boutique", "/services/creer-boutique-shopify-lille"]]} />
     </div>
   );
 }

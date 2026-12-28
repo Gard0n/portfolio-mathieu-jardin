@@ -2,12 +2,14 @@ import Image from "next/image";
 import { Squiggle } from "@/components/Squiggle";
 import { Button } from "@/components/Button";
 import { cn } from "@/lib/utils";
+import { seo } from "@/lib/seo";
 
-export const metadata = {
-  title: "Le labo",
+export const metadata = seo({
+  title: "Le labo : mes projets perso",
   description:
-    "Les projets perso de Mathieu Jardin : des outils construits pour un vrai besoin, testés pour de vrai. Nexus, Bullet Journal, GRDN Music."
-};
+    "Les projets perso de Mathieu Jardin, construits pour un vrai besoin et testés pour de vrai : Nexus, Bullet Journal et GRDN Music.",
+  path: "/labo"
+});
 
 const principles = [
   ["Un vrai besoin d'abord", "Chaque projet part d'un problème que j'ai moi-même. Pas d'exercice pour l'exercice."],

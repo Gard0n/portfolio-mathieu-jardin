@@ -1,15 +1,15 @@
-import type { Metadata } from "next";
 import { Squiggle } from "@/components/Squiggle";
 import { SectionTitle } from "@/components/case/CaseKit";
 import { AutresBesoins } from "@/components/besoin/BesoinKit";
 import { Diagnostic } from "@/components/besoin/Diagnostic";
+import { seo } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = seo({
   title: "Diagnostic gratuit de ta boutique en ligne",
   description:
-    "10 questions, 3 minutes : découvre les 3 priorités de ta boutique en ligne, ce qu'elles risquent de te coûter et quoi faire. Gratuit, sans compte ni email.",
-  alternates: { canonical: "/diagnostic/" }
-};
+    "10 questions, 3 minutes : trouve les 3 priorités de ta boutique en ligne, leur conséquence et quoi faire. Gratuit, sans compte ni email.",
+  path: "/diagnostic"
+});
 
 const regles: [string, string][] = [
   ["Pas d'email à donner", "Tu vois ton résultat tout de suite, en entier. Tu m'écris seulement si tu en as envie."],

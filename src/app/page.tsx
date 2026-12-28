@@ -4,11 +4,15 @@ import { Button } from "@/components/Button";
 import { Squiggle } from "@/components/Squiggle";
 import { Loop, Numeral, Pill, SectionTitle } from "@/components/case/CaseKit";
 import { cn } from "@/lib/utils";
+import { seo } from "@/lib/seo";
 
-export const metadata = {
-  title: { absolute: "Freelance Shopify à Lille : création, migration, amélioration - GRDN" },
-  alternates: { canonical: "/" }
-};
+export const metadata = seo({
+  title: "Freelance Shopify à Lille : création, migration, amélioration",
+  description:
+    "Freelance Shopify à Lille : création de boutique dès 800 €, migration PrestaShop ou WooCommerce, audit et apps sur mesure. Prix affichés, avis franc.",
+  path: "/",
+  absolute: true
+});
 
 const ticker = [
   "+49 % de commandes",
@@ -25,14 +29,14 @@ const offers = [
     title: "Créer & migrer",
     body: "Une boutique Shopify qui part de zéro ou qui quitte une autre plateforme, sans rien perdre en route.",
     tag: "Création & Migration · dès 800 €",
-    href: "/services"
+    href: "/services/creer-boutique-shopify-lille"
   },
   {
     n: "02",
     title: "Faire grandir",
     body: "Une boutique qui tourne mais que plus personne n'améliore : panier, fiches, fidélité, une brique par mois.",
     tag: "Maintenance & Retainer · dès 500 €/mois",
-    href: "/services"
+    href: "/services/ameliorer-boutique-shopify"
   },
   {
     n: "03",
